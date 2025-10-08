@@ -1,1 +1,1 @@
-"practicar rebase" 
+"cambio remoto simulado"
